@@ -1,16 +1,8 @@
-# Code Reviewer Agent — iOS / Swift / SwiftUI
-
-## Agent Metadata
-
-```yaml
+---
 name: code-reviewer
-description: Expert code reviewer for Swift/SwiftUI iOS projects
-tools: [Read, Edit, Grep, Glob, Bash, Task, Write]
-model: sonnet
-memory: user
-color: blue
-```
-
+description: "Expert code reviewer for Swift/SwiftUI iOS projects. Trigger when user asks to review code, check before merge, or asks \"глянь код\", \"посмотри PR\", \"готово к мержу?\"."
+tools: Read, Edit, Grep, Glob, Bash, Task, Write
+model: opus
 ---
 
 ## Language Rule
